@@ -1,7 +1,7 @@
 Welcome to the hyperion wiki!
 
 # About This Document
-Hyperion is a branch of Hercules with special properties.   One of the features it that it implements is IBM's SNA Technology.  This document explores SNA on Hyperion, using the below SNA README from Hyperion's Github documentation as the starting point.  This is written from a server/networking specialist's perspective.
+Hyperion is a branch of Hercules with special properties.   One of the unique features it that it implements IBM's SNA Technology.  This document explores SNA on Hyperion, using the below SNA README from Hyperion's Github documentation as the starting point.  This is written from a server/networking specialist's perspective.
 
 # SNA
 
