@@ -13,4 +13,16 @@ The main documentation for implementing SNA is here:
 
 # More to Come Later in 2024
 
-Documentation and ideas to be posted here later in 2024.  This may include using Hyperion with IBM Personal Communications 3270 on Windows 95/2000, Microsoft SNA Server, IBM OS/2 Communications Server, Novell Netware SAA (NWSAA) and others.   We will explore simplistic setups using OS/390 with subarea networking, and delve into APPN interconnectivity.
+Documentation and ideas to be posted here later in 2024.  This may include using Hyperion with IBM Personal Communications 3270 on Windows 95/2000, Microsoft SNA Server, IBM OS/2 Communications Server, Novell Netware SAA (NWSAA) and others.   We will explore simplistic setups using OS/390 with subarea networking, and delve into APPN inter-connectivity.
+
+## Base Configuration
+
+Materials Needed:
+* IBM OS/390 with license
+* SNA Documentation
+SNA Network Implementation Guide, SNA Resource Definition, Implementing SNA
+
+## Subarea
+
+## APPN
+## 
